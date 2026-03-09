@@ -1,0 +1,31 @@
+{
+  "log_file": "/var/log/mcproxy.log",
+  "stats_file": "/var/lib/mcproxy/stats.json",
+  "telegram": {
+    "enabled": false,
+    "token": "YOUR_BOT_TOKEN",
+    "chat_id": "YOUR_CHAT_ID"
+  },
+  "servers": [
+    {
+      "name": "Lobby",
+      "port": 25565,
+      "target": "10.0.0.1:25565",
+      "tcp": true,
+      "udp": true,
+      "max_connections": 200,
+      "health_check": true,
+      "proxy_protocol": false
+    },
+    {
+      "name": "Survival",
+      "port": 25566,
+      "target": "10.0.0.2:25565",
+      "tcp": true,
+      "udp": true,
+      "max_connections": 200,
+      "health_check": true,
+      "proxy_protocol": false
+    }
+  ]
+}
